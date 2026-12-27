@@ -6,6 +6,16 @@ export const Route = createFileRoute("/")({ component: App })
 
 const projects = [
   {
+    name: "Deft",
+    href: "https://usedeft.dev",
+    description: "Design skills directory for coding agents",
+  },
+  {
+    name: "Shadtionary",
+    href: "https://shadtionary.com",
+    description: "Visual dictionary for web UI",
+  },
+  {
     name: "Shoogle",
     href: "https://shoogle.dev",
     description: "Shadcn search engine",
@@ -14,11 +24,6 @@ const projects = [
     name: "Formcn",
     href: "https://formcn.dev",
     description: "Production-ready shadcn UI form builder",
-  },
-  {
-    name: "Cardcn",
-    href: "https://cardcn.dev",
-    description: "Collection of shadcn cards",
   },
   {
     name: "Nextradar",
